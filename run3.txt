@@ -1,0 +1,15 @@
+flex 3a_english_no_symtable.l
+gcc lex.yy.c -lfl -o eng_no_sym
+./eng_no_sym
+
+flex 3b_english_with_symtable.l
+gcc lex.yy.c -lfl -o eng_sym
+./eng_sym
+
+flex 3c_clang_no_symtable.l
+gcc lex.yy.c -lfl -o c_no_sym
+./c_no_sym < sample_input.c
+
+flex 3d_clang_with_symtable.l
+gcc lex.yy.c -lfl -o c_sym
+./c_sym < sample_input.c

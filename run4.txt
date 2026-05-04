@@ -1,0 +1,11 @@
+# 4.A
+yacc -d arith.y && flex arith.l && gcc lex.yy.c y.tab.c -o arith
+echo "4.A compiled OK"
+
+# 4.B
+yacc -d func.y  && flex func.l  && gcc lex.yy.c y.tab.c -o func -lm
+echo "4.B compiled OK"
+
+# 4.C
+yacc -d var.y   && flex var.l   && gcc lex.yy.c y.tab.c -o var
+echo "4.C compiled OK"
